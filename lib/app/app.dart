@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:responsivesss/UI/home/presentation/home_page.dart' show HomePage;
@@ -28,6 +29,9 @@ class App extends StatelessWidget {
 
     return MaterialApp.router(
       title: 'Responsive Home',
+       locale: context.locale,                               // <-- add
+      supportedLocales: context.supportedLocales,           // <-- add
+      localizationsDelegates: context.localizationDelegates,// <-- add
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       routerConfig: router,

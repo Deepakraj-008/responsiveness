@@ -1,0 +1,16 @@
+{
+  "appTitle": "Your App",
+  "featured": "Featured",
+  "browseAll": "Browse All",
+
+  "featuredItemTitle": "Featured #{}",
+  "featuredItemDesc": "A short two-line description for item number {} in featured list.",
+
+  "itemTitle": "Item #{}",
+  "gridItemDesc": "Grid item {} — handy for quick browsing. This text is clamped.",
+
+  "itemsCount": "{} items",
+  "uiOriginal": "Original UI",
+"uiAdaptive": "Adaptive UI"
+
+}

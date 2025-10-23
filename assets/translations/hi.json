@@ -1,0 +1,13 @@
+{
+  "appTitle": "आपका ऐप",
+  "featured": "फ़ीचर्ड",
+  "browseAll": "सब देखें",
+
+  "featuredItemTitle": "फ़ीचर्ड #{}",
+  "featuredItemDesc": "फ़ीचर्ड सूची में आइटम नंबर {} का छोटा विवरण।",
+
+  "itemTitle": "आइटम #{}",
+  "gridItemDesc": "ग्रिड आइटम {} — त्वरित ब्राउज़िंग के लिए उपयोगी।",
+
+  "itemsCount": "{} आइटम"
+}
